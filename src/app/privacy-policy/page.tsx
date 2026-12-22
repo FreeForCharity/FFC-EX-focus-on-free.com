@@ -14,6 +14,7 @@ export const metadata: Metadata = pageMetadata({
 
 const p = 'text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]'
 const li = 'text-[14px] text-[#666] leading-[24px] font-[500]'
+const h3 = 'text-[18px] text-[#333] pb-[10px] leading-[24px] font-[700]'
 
 export default function PrivacyPolicy() {
   return (
@@ -26,7 +27,6 @@ export default function PrivacyPolicy() {
           <p className={p}>
             <em>Effective Date: 12-22-2026</em>
           </p>
-
           {/* Section 1 */}
           <ol className="list-decimal list-inside pb-[1em]">
             <li>
@@ -37,34 +37,33 @@ export default function PrivacyPolicy() {
           </ol>
           <p className={p}>
             At {siteConfig.name}, accessible from{' '}
-            {/*
-              siteUrl(), not siteConfig.url -- see ContactDetails: the origin
-              alone drops the GitHub Pages base path and links off this site.
-            */}
+            {/* siteUrl(), not siteConfig.url -- see ContactDetails: the origin alone drops the GitHub Pages base path and links off this site. */}
             <a href={siteUrl('/')} className="text-[#0062cc] underline">
               {siteUrl('/')}
             </a>
-            , we collect as little as we can. This policy says what this website collects, what we
-            use it for, and what you can ask us to do about it.
+            , your privacy is one of our primary concerns. This Privacy Policy document contains
+            types of information we collect and record, and how we use it. By using our website, you
+            hereby consent to our Privacy Policy and agree to its terms.
           </p>
-
           {/* Section 2 */}
           <ol className="list-decimal list-inside pb-[1em]" start={2}>
             <li>
               <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
-                <strong>Who We Are, and How This Site Is Provided</strong>
+                <strong>Who We Are</strong>
               </h2>
             </li>
           </ol>
           <p className={p}>
+            Our website address is:{' '}
+            <a href={siteUrl('/')} className="text-[#0062cc] underline">
+              {siteUrl('/')}
+            </a>
+          </p>
+          <p className={p}>
             {siteConfig.name} is an information technology consulting business. It is responsible
             for this website and for the personal data described in this policy.
           </p>
-          <ContactDetails />
-          <div className="pt-[14px]">
-            <SupportingOrgDisclosure analyticsEnabled={false} />
-          </div>
-
+          <SupportingOrgDisclosure analyticsEnabled={false} />
           {/* Section 3 */}
           <ol className="list-decimal list-inside pb-[1em]" start={3}>
             <li>
@@ -73,82 +72,68 @@ export default function PrivacyPolicy() {
               </h2>
             </li>
           </ol>
-          <ul className="list-disc list-inside space-y-[4px] pb-[1em]">
-            <li className={li}>
-              <strong>Appointment form:</strong> The form asks for your name, email address, phone
-              number and areas of interest. It does not send anything by itself. It opens your own
-              email app with a message to us, and we receive those details only if you send that
-              message.
-            </li>
-            <li className={li}>
-              <strong>Email:</strong> If you write to us, we receive your address and whatever you
-              put in the message.
-            </li>
-            <li className={li}>
-              <strong>Cookies:</strong> This site sets one cookie, which remembers your answer to
-              the cookie notice.
-            </li>
-            <li className={li}>
-              <strong>Search:</strong> The site search runs in your browser. We do not receive what
-              you search for.
-            </li>
-          </ul>
+          <h3 className={h3}>3.1. Appointment Form and Email</h3>
           <p className={p}>
-            This website has no comments, user accounts, file uploads or online payments. It loads
-            no analytics or advertising tags.
+            When you ask for an appointment, the form asks for your name, email address, phone
+            number and areas of interest. The form does not send anything by itself. It opens your
+            own email app with a message to us, and we receive those details only if you send that
+            message. If you write to us directly, we receive your email address and whatever you put
+            in the message.
           </p>
+          <h3 className={h3}>3.2. Cookies</h3>
           <p className={p}>
-            See our{' '}
+            Our website sets one cookie, which remembers your answer to the cookie notice. It loads
+            no analytics or advertising tags. See our{' '}
             <Link href="/cookie-policy" className="text-[#0062cc] underline">
               Cookie Policy
             </Link>{' '}
-            for details of the cookie.
+            for details.
           </p>
-
-          {/* Section 4 */}
-          <ol className="list-decimal list-inside pb-[1em]" start={4}>
-            <li>
-              <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
-                <strong>Services From Other Companies</strong>
-              </h2>
-            </li>
-          </ol>
+          <h3 className={h3}>3.3. Embedded Content from Other Websites</h3>
           <p className={p}>
-            Some parts of this website come from other companies, and their own privacy policies
-            apply to them:
+            The reviews box on our home page is embedded content from Synup. Embedded content from
+            other websites behaves as if you have visited the other website directly. These websites
+            may:
           </p>
           <ul className="list-disc list-inside space-y-[4px] pb-[1em]">
+            <li className={li}>Collect data about you.</li>
+            <li className={li}>Use cookies.</li>
+            <li className={li}>Embed additional third-party tracking.</li>
             <li className={li}>
-              <strong>Reviews:</strong> The reviews box on the home page is loaded from Synup. When
-              that page opens, your browser connects to Synup, which receives your IP address and
-              browser details and may set its own cookies.
-            </li>
-            <li className={li}>
-              <strong>Business scan:</strong> The links to scan.focus-on-free.com open a separate
-              scan tool. What you type there goes to that tool.
+              Monitor your interaction with the embedded content, including tracking your
+              interaction if you have an account and are logged in to that website.
             </li>
           </ul>
-
-          {/* Section 5 */}
-          <ol className="list-decimal list-inside pb-[1em]" start={5}>
+          <h3 className={h3}>3.4. What This Website Does Not Have</h3>
+          <p className={p}>
+            This website has no comments, user accounts, file uploads or online payments. The site
+            search runs in your browser, and we do not receive what you search for.
+          </p>
+          {/* Section 4 */}
+          <ol className="list-decimal list-inside pb-[1em]" start={4}>
             <li>
               <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
                 <strong>How We Use Your Information</strong>
               </h2>
             </li>
           </ol>
+          <p className={p}>We use the collected information for various purposes:</p>
           <ul className="list-disc list-inside space-y-[4px] pb-[1em]">
-            <li className={li}>To answer you and to set up an appointment.</li>
-            <li className={li}>To prepare for and carry out consulting work you ask us for.</li>
-            <li className={li}>To meet our legal obligations.</li>
+            <li className={li}>
+              <strong>To Operate and Maintain Our Website:</strong> Ensuring smooth functionality
+              and user experience.
+            </li>
+            <li className={li}>
+              <strong>To Improve Customer Service:</strong> Your information helps us respond to
+              your requests and support needs more efficiently.
+            </li>
+            <li className={li}>
+              <strong>To Provide Our Services:</strong> We use it to set up appointments and to
+              carry out consulting work you ask us for.
+            </li>
           </ul>
-          <p className={p}>
-            We do not use it for advertising, and we do not add you to a mailing list because you
-            contacted us.
-          </p>
-
-          {/* Section 6 */}
-          <ol className="list-decimal list-inside pb-[1em]" start={6}>
+          {/* Section 5 */}
+          <ol className="list-decimal list-inside pb-[1em]" start={5}>
             <li>
               <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
                 <strong>Who We Share Your Data With</strong>
@@ -156,76 +141,96 @@ export default function PrivacyPolicy() {
             </li>
           </ol>
           <p className={p}>
-            We do not sell, trade or rent your personal information. We share it only with:
+            We respect your privacy and do not sell, trade, or rent your personal identification
+            information to others. However:
           </p>
           <ul className="list-disc list-inside space-y-[4px] pb-[1em]">
             <li className={li}>
-              <strong>Service providers:</strong> Companies that help us run the business, such as
-              our email provider, and only for that purpose.
+              <strong>Service Providers:</strong> We may share your information with third-party
+              service providers to help us operate our website or administer activities on our
+              behalf, such as our email provider.
             </li>
             <li className={li}>
-              <strong>Authorities:</strong> Where the law requires it.
+              <strong>Legal Obligations:</strong> We may disclose your information if required to do
+              so by law or in response to valid requests by public authorities.
             </li>
           </ul>
-
-          {/* Section 7 */}
-          <ol className="list-decimal list-inside pb-[1em]" start={7}>
+          {/* Section 6 */}
+          <ol className="list-decimal list-inside pb-[1em]" start={6}>
             <li>
               <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
-                <strong>How Long We Keep It</strong>
+                <strong>Data Retention</strong>
               </h2>
             </li>
           </ol>
           <p className={p}>
-            We keep emails and appointment requests for as long as we need them to answer you, to do
-            work you asked for, or to meet a legal duty. You can ask us to delete them sooner.
+            We keep emails and appointment requests for as long as we need them to respond to you,
+            to do work you asked for, or to meet a legal obligation. You can ask us to delete them
+            sooner.
           </p>
-
-          {/* Section 8 */}
-          <ol className="list-decimal list-inside pb-[1em]" start={8}>
+          {/* Section 7 */}
+          <ol className="list-decimal list-inside pb-[1em]" start={7}>
             <li>
               <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
                 <strong>Your Rights Over Your Data</strong>
               </h2>
             </li>
           </ol>
-          <p className={p}>Wherever you live, you can ask us to:</p>
+          <p className={p}>You have the following data protection rights:</p>
           <ul className="list-disc list-inside space-y-[4px] pb-[1em]">
-            <li className={li}>Give you a copy of the personal information we hold about you.</li>
-            <li className={li}>Correct it if it is wrong or incomplete.</li>
-            <li className={li}>Delete it, unless the law requires us to keep it.</li>
-            <li className={li}>Stop using it, or limit how we use it.</li>
+            <li className={li}>
+              <strong>Access and Portability:</strong> Request a copy of the personal data we hold
+              about you.
+            </li>
+            <li className={li}>
+              <strong>Correction:</strong> Request that we correct any personal information if it is
+              inaccurate or incomplete.
+            </li>
+            <li className={li}>
+              <strong>Erasure:</strong> Request that we erase your personal data, under certain
+              conditions.
+            </li>
+            <li className={li}>
+              <strong>Restrict Processing:</strong> Object to our processing of your personal data,
+              under certain conditions.
+            </li>
+            <li className={li}>
+              <strong>Withdraw Consent:</strong> Withdraw your consent at any time where we relied
+              on your consent to process your personal information.
+            </li>
           </ul>
           <p className={p}>
-            Write to <ContactEmail className="text-[#0062cc] underline" />. We may ask you to
-            confirm who you are before we act, and we will not treat you differently for asking.
+            To exercise these rights, please contact us at{' '}
+            <ContactEmail className="text-[#0062cc] underline" />.
           </p>
-          <p className={p}>
-            Some places, including California, the European Union and the United Kingdom, give you
-            further legal rights, which we will respect where they apply to you. In the European
-            Union and the United Kingdom you can also complain to your data protection authority.
-          </p>
-          <p className={p}>
-            We do not sell personal information or share it for cross-context behavioral
-            advertising, so there is no sale to opt out of.
-          </p>
-
-          {/* Section 9 */}
-          <ol className="list-decimal list-inside pb-[1em]" start={9}>
+          {/* Section 8 */}
+          <ol className="list-decimal list-inside pb-[1em]" start={8}>
             <li>
               <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
-                <strong>Security</strong>
+                <strong>Security Measures</strong>
               </h2>
             </li>
           </ol>
           <p className={p}>
-            This website is served over an encrypted connection. No method of sending or storing
-            information is completely secure, so please do not send passwords or other sensitive
+            We implement measures to maintain the safety of your personal information:
+          </p>
+          <ul className="list-disc list-inside space-y-[4px] pb-[1em]">
+            <li className={li}>
+              <strong>Secure Socket Layer (SSL) Technology:</strong> To encrypt information sent
+              between your browser and this website.
+            </li>
+            <li className={li}>
+              <strong>Access Controls:</strong> Limited access to your personal data to those who
+              have a business need to know.
+            </li>
+          </ul>
+          <p className={p}>
+            However, please note that no method of transmission over the Internet or method of
+            electronic storage is 100% secure. Please do not send passwords or other sensitive
             details by email.
           </p>
-
-          {/* Section 10 */}
-          <ol className="list-decimal list-inside pb-[1em]" start={10}>
+          {/* Section 9 */}
+          <ol className="list-decimal list-inside pb-[1em]" start={9}>
             <li>
               <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
                 <strong>Third-Party Links</strong>
@@ -233,24 +238,54 @@ export default function PrivacyPolicy() {
             </li>
           </ol>
           <p className={p}>
-            This website links to sites we do not run. We are not responsible for their content or
-            privacy practices, and we encourage you to read their policies.
+            Our website contains links to other sites and services, such as our review page and
+            business scan tool. We have no control over and assume no responsibility for the
+            content, privacy policies, or practices of any third-party sites or services. We
+            encourage you to review the Privacy Policy of every site you visit.
           </p>
-
-          {/* Section 11 */}
-          <ol className="list-decimal list-inside pb-[1em]" start={11}>
+          {/* Section 10 */}
+          <ol className="list-decimal list-inside pb-[1em]" start={10}>
             <li>
               <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
                 <strong>Children’s Privacy</strong>
               </h2>
             </li>
           </ol>
+          <p className={p}>Protecting the privacy of young children is especially important:</p>
+          <ul className="list-disc list-inside space-y-[4px] pb-[1em]">
+            <li className={li}>
+              <strong>Age Restrictions:</strong> Our services are not intended for individuals under
+              the age of 13.
+            </li>
+            <li className={li}>
+              <strong>Parental Consent:</strong> We do not knowingly collect personal information
+              from children under 13 without parental consent. If you believe we might have any
+              information from or about a child under 13, please contact us immediately.
+            </li>
+          </ul>
+          {/* Section 11 */}
+          <ol className="list-decimal list-inside pb-[1em]" start={11}>
+            <li>
+              <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
+                <strong>International Data Transfers</strong>
+              </h2>
+            </li>
+          </ol>
           <p className={p}>
-            This website is for businesses. It is not meant for children under 13, and we do not
-            knowingly collect their personal information. If you believe a child has sent us
-            information, please contact us and we will delete it.
+            Your information may be transferred to, and maintained on, computers located outside of
+            your state, province, country, or other governmental jurisdiction where data protection
+            laws may differ:
           </p>
-
+          <ul className="list-disc list-inside space-y-[4px] pb-[1em]">
+            <li className={li}>
+              <strong>Consent to Transfer:</strong> Your consent to this Privacy Policy followed by
+              your submission of such information represents your agreement to that transfer.
+            </li>
+            <li className={li}>
+              <strong>Compliance with Laws:</strong> We will take all steps reasonably necessary to
+              ensure that your data is treated securely and in accordance with this Privacy Policy.
+            </li>
+          </ul>
           {/* Section 12 */}
           <ol className="list-decimal list-inside pb-[1em]" start={12}>
             <li>
@@ -259,11 +294,18 @@ export default function PrivacyPolicy() {
               </h2>
             </li>
           </ol>
-          <p className={p}>
-            If we change this policy, we will post the new version on this page with a new effective
-            date.
-          </p>
-
+          <p className={p}>We may update our Privacy Policy from time to time:</p>
+          <ul className="list-disc list-inside space-y-[4px] pb-[1em]">
+            <li className={li}>
+              <strong>Notification of Changes:</strong> Any changes will be posted on this page with
+              an updated effective date.
+            </li>
+            <li className={li}>
+              <strong>Review Periodically:</strong> We encourage users to frequently check this page
+              for any changes to stay informed about how we are helping to protect the personal
+              information we collect.
+            </li>
+          </ul>
           {/* Section 13 */}
           <ol className="list-decimal list-inside pb-[1em]" start={13}>
             <li>
@@ -272,8 +314,14 @@ export default function PrivacyPolicy() {
               </h2>
             </li>
           </ol>
-          <p className={p}>If you have any questions about this policy, please contact us:</p>
+          <p className={p}>
+            If you have any questions about this Privacy Policy, please contact us:
+          </p>
           <ContactDetails />
+          <p className={`${p} pt-[10px]`}>
+            Your trust matters to us, and we are committed to protecting your personal information
+            and using it responsibly.
+          </p>{' '}
         </div>
       </div>
     </main>

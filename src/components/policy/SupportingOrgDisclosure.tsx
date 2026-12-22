@@ -5,14 +5,14 @@ import { GTM_ID } from '@/lib/analytics.config'
 /**
  * How this website is provided, and what that means for a visitor's data.
  *
- * Every FFC-supported charity site is a static export served by infrastructure
- * the charity does not itself operate. That arrangement is invisible to a
+ * This site is a static export served by infrastructure the firm does not itself
+ * operate. That arrangement is invisible to a
  * visitor reading a privacy policy, and it materially changes two things a
  * privacy policy is supposed to answer: who to contact, and what the operator
  * can actually do about a request. Stating it is the honest position, and it
  * scopes the commitments the rest of the policy makes.
  *
- * Config-driven so it stays correct on every fork: the charity's name and the
+ * Config-driven so it stays correct on every fork: the site's name and the
  * supporting organization both come from `src/lib/site.config.ts`, and the
  * analytics paragraph reflects whether a container is actually configured
  * rather than asserting a fixed answer.
@@ -39,7 +39,7 @@ export default function SupportingOrgDisclosure({
   return (
     <div>
       <p className={p}>
-        {siteConfig.name} participates in the free website program run by{' '}
+        This website is hosted by{' '}
         <a
           href={siteConfig.supportedBy.url}
           className="text-[#0062cc] underline"
@@ -48,10 +48,8 @@ export default function SupportingOrgDisclosure({
         >
           {supporter}
         </a>
-        , a US 501(c)(3) nonprofit that provides websites, domain management and related
-        infrastructure to charitable organizations at no cost. This site is built from a template{' '}
-        {supporter} maintains and is published as a set of static files — there is no application
-        server, database or user account system behind it.
+        . It is published as a set of static files: there is no application server, database or user
+        account system behind it.
       </p>
 
       <p className={p}>
@@ -125,9 +123,8 @@ export default function SupportingOrgDisclosure({
       </ul>
 
       <p className={p}>
-        {supporter}&apos;s own policies govern its separate services, including the supporter and
-        volunteer accounts on its hub. Those are linked in the footer of this site and are distinct
-        from this policy, which covers {siteConfig.name} and this website only.
+        {supporter}&apos;s own policies govern its separate services. This policy covers{' '}
+        {siteConfig.name} and this website only.
       </p>
     </div>
   )

@@ -15,6 +15,7 @@ const LAST_UPDATED = 'December 22, 2026'
 
 const p = 'text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]'
 const li = 'text-[14px] text-[#666] leading-[24px] font-[500]'
+const h3 = 'text-[18px] text-[#333] pb-[10px] leading-[24px] font-[700]'
 
 export default function CookiePolicy() {
   return (
@@ -27,7 +28,6 @@ export default function CookiePolicy() {
           <p className={p}>
             <em>Last Updated: {LAST_UPDATED}</em>
           </p>
-
           {/* Section 1 */}
           <ol className="list-decimal list-inside pb-[1em]">
             <li>
@@ -37,19 +37,37 @@ export default function CookiePolicy() {
             </li>
           </ol>
           <p className={p}>
-            Cookies are small text files that a website stores on your device. Some are deleted when
-            you close your browser. Others stay for a set time.
+            Cookies are small text files that are placed on your device when you visit a website.
+            They are widely used to make websites work more efficiently and provide information to
+            website owners. Cookies can be &quot;persistent&quot; or &quot;session&quot; cookies.
+            Persistent cookies remain on your device after you close your browser, while session
+            cookies are deleted when you close your browser.
           </p>
-
           {/* Section 2 */}
           <ol className="list-decimal list-inside pb-[1em]" start={2}>
             <li>
               <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
-                <strong>The Cookie We Use</strong>
+                <strong>How We Use Cookies</strong>
               </h2>
             </li>
           </ol>
-          <p className={p}>The {siteConfig.name} website sets one cookie of its own:</p>
+          <p className={p}>
+            When you visit the {siteConfig.name} website, we use one cookie, to remember your cookie
+            consent preferences. We do not use cookies for analytics, advertising or tracking.
+          </p>
+          {/* Section 3 */}
+          <ol className="list-decimal list-inside pb-[1em]" start={3}>
+            <li>
+              <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
+                <strong>Types of Cookies We Use</strong>
+              </h2>
+            </li>
+          </ol>
+          <h3 className={h3}>3.1 Necessary Cookies</h3>
+          <p className={p}>
+            This cookie stores your cookie consent preferences. It does not store any personally
+            identifiable information, and it is set only when you answer the cookie notice.
+          </p>
           <div className="bg-gray-50 p-4 rounded-lg mb-4 overflow-x-auto">
             <table className="w-full text-sm">
               <thead>
@@ -70,25 +88,18 @@ export default function CookiePolicy() {
               </tbody>
             </table>
           </div>
+          <h3 className={h3}>3.2 Cookies From Other Companies</h3>
           <p className={p}>
-            It is set only when you answer the notice, and it holds nothing that identifies you.
-            This website loads no analytics or advertising cookies, whichever answer you choose.
-          </p>
-
-          {/* Section 3 */}
-          <ol className="list-decimal list-inside pb-[1em]" start={3}>
-            <li>
-              <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
-                <strong>Cookies From Other Companies</strong>
-              </h2>
-            </li>
-          </ol>
-          <p className={p}>
-            The reviews box on the home page is loaded from Synup, which may set its own cookies
+            The reviews box on our home page is loaded from Synup, which may set its own cookies
             when that page opens. We do not control those cookies and cannot read them. Sites we
             link to, such as the business scan tool, have their own policies.
           </p>
-
+          <h3 className={h3}>3.3 Analytics and Marketing Cookies</h3>
+          <p className={p}>
+            This website loads no analytics or marketing cookies, whichever answer you choose in the
+            cookie notice. If that changes, we will ask for your consent and update this policy
+            first.
+          </p>
           {/* Section 4 */}
           <ol className="list-decimal list-inside pb-[1em]" start={4}>
             <li>
@@ -97,26 +108,57 @@ export default function CookiePolicy() {
               </h2>
             </li>
           </ol>
+          <p className={p}>You have several options for managing cookies:</p>
+          <h3 className={h3}>4.1 Cookie Notice</h3>
           <p className={p}>
-            Your browser settings let you view, block or delete cookies, including those from other
-            companies. If you delete the cookie above, the notice will appear again on your next
-            visit. The website works without it.
+            When you first visit our website, you&apos;ll see a cookie notice where you can accept
+            or decline. You can change your answer at any time with the Cookie settings link at the
+            bottom of the page.
           </p>
-
+          <h3 className={h3}>4.2 Browser Settings</h3>
+          <p className={p}>
+            Most web browsers allow you to control cookies through their settings. You can
+            typically:
+          </p>
+          <ul className="list-disc list-inside space-y-[4px] pb-[1em]">
+            <li className={li}>View what cookies are stored and delete them individually</li>
+            <li className={li}>Block third-party cookies</li>
+            <li className={li}>Block all cookies from specific websites</li>
+            <li className={li}>Block all cookies from being set</li>
+            <li className={li}>Delete all cookies when you close your browser</li>
+          </ul>
+          <p className={p}>
+            If you delete or block our cookie, the website still works, but the cookie notice will
+            appear again on your next visit.
+          </p>
           {/* Section 5 */}
           <ol className="list-decimal list-inside pb-[1em]" start={5}>
             <li>
               <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
-                <strong>Updates to This Policy</strong>
+                <strong>Do Not Track Signals</strong>
               </h2>
             </li>
           </ol>
           <p className={p}>
-            If the cookies on this website change, we will update this page and the date at the top.
+            Some browsers have a &quot;Do Not Track&quot; feature that lets you tell websites that
+            you do not want to have your online activities tracked. At this time, we do not respond
+            to browser &quot;Do Not Track&quot; signals.
           </p>
-
           {/* Section 6 */}
           <ol className="list-decimal list-inside pb-[1em]" start={6}>
+            <li>
+              <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
+                <strong>Updates to This Cookie Policy</strong>
+              </h2>
+            </li>
+          </ol>
+          <p className={p}>
+            We may update this Cookie Policy from time to time to reflect changes in our practices
+            or for other operational, legal, or regulatory reasons. Please review this policy
+            periodically for changes.
+          </p>
+          {/* Section 7 */}
+          <ol className="list-decimal list-inside pb-[1em]" start={7}>
             <li>
               <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
                 <strong>Contact Us</strong>
@@ -125,13 +167,21 @@ export default function CookiePolicy() {
           </ol>
           <p className={p}>If you have questions about our use of cookies, please contact us:</p>
           <ContactDetails />
-          <p className={`${p} pt-[10px]`}>
-            For more about how we handle personal information, see our{' '}
+          {/* Section 8 */}
+          <ol className="list-decimal list-inside pb-[1em]" start={8}>
+            <li>
+              <h2 className="text-[26px] leading-[26px] font-[700] text-[#333] mb-[10px]">
+                <strong>More Information</strong>
+              </h2>
+            </li>
+          </ol>
+          <p className={p}>
+            For more information about how we handle your personal data, please see our{' '}
             <Link href="/privacy-policy" className="text-blue-600 underline">
               Privacy Policy
             </Link>
             .
-          </p>
+          </p>{' '}
         </div>
       </div>
     </main>
