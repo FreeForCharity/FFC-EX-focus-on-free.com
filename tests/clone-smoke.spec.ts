@@ -73,7 +73,7 @@ test('not-found page uses the site design and footer', async ({ page }) => {
   const footer = page.locator('#ffc-standard-footer')
   await expect(footer).toHaveCount(1)
   await expect(footer.getByRole('link', { name: 'Free For Charity' })).toBeVisible()
-  await expect(footer.getByRole('link', { name: 'How to edit this site' })).toBeVisible()
+  await expect(footer.getByRole('link', { name: 'Manage this site' })).toBeVisible()
   await expect(page.locator('body')).not.toContainText('Awaiting information')
   expect(broken).toEqual([])
 })
