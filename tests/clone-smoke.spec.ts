@@ -57,3 +57,23 @@ for (const path of PAGES) {
     for (const e of errors) test.info().annotations.push({ type: 'pageerror', description: e })
   })
 }
+
+// Without this the not-found page keeps the template's own footer, which asks
+// for a charity's EIN and donations.
+test('not-found page uses the site design and footer', async ({ page }) => {
+  const broken: string[] = []
+  page.on('response', (r) => {
+    const kind = r.request().resourceType()
+    if (['stylesheet', 'script', 'image', 'font'].includes(kind) && r.status() >= 400) {
+      broken.push(`${r.status()} ${r.url()}`)
+    }
+  })
+  await page.goto('404.html')
+  await expect(page.getByRole('heading', { name: /can.t find that page/i })).toBeVisible()
+  const footer = page.locator('#ffc-standard-footer')
+  await expect(footer).toHaveCount(1)
+  await expect(footer.getByRole('link', { name: 'Free For Charity' })).toBeVisible()
+  await expect(footer.getByRole('link', { name: 'How to edit this site' })).toBeVisible()
+  await expect(page.locator('body')).not.toContainText('Awaiting information')
+  expect(broken).toEqual([])
+})
