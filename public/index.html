@@ -204,6 +204,29 @@ var genesis_responsive_menu = {"mainMenu":"Menu","menuIconClass":"ionicons-befor
 		if (input.value === input.defaultValue && !input.hasAttribute('aria-invalid')) return;
 		check(input);
 	});
+	/* Clear a mistake while it is being fixed. Clearing it on leaving the box would
+	   move the send button from under the pointer and lose the first press. */
+	form.addEventListener('input', function (e) {
+		if (e.target.getAttribute('aria-invalid') === 'true' && !problem(e.target)) check(e.target);
+	});
+	function copyButton(text) {
+		var button = document.createElement('button');
+		button.type = 'button';
+		button.className = 'forminator-button';
+		button.style.cssText = 'display:block;margin-top:12px';
+		button.textContent = 'Copy my request';
+		button.addEventListener('click', function () {
+			var box = document.createElement('textarea');
+			box.value = text;
+			box.style.cssText = 'position:fixed;top:0;opacity:0';
+			document.body.appendChild(box);
+			box.select();
+			button.textContent = document.execCommand('copy') ? 'Copied' : 'Copying is blocked here';
+			box.remove();
+			button.focus();
+		});
+		return button;
+	}
 	form.addEventListener('submit', function (e) {
 		e.preventDefault();
 		var bad = Array.prototype.filter.call(form.querySelectorAll('.forminator-input'), function (input) { return !check(input); });
@@ -216,7 +239,9 @@ var genesis_responsive_menu = {"mainMenu":"Menu","menuIconClass":"ionicons-befor
 		var body = 'Name: ' + form.elements.Name.value + '\nEmail: ' + form.elements.Email.value +
 			'\nPhone: ' + form.elements.Phone.value + '\nAreas of interest: ' + (areas.join(', ') || 'not given');
 		window.location.href = 'mailto:' + to + '?subject=' + encodeURIComponent('Schedule an appointment') + '&body=' + encodeURIComponent(body);
-		document.getElementById('fof-form-status').innerHTML = 'Your email app should open with your request. Press Send there to finish. If it didn\'t open, write to <a href="mailto:' + to + '">' + to + '</a>.';
+		var status = document.getElementById('fof-form-status');
+		status.innerHTML = 'Your email app should open with your request. Press Send there to finish. If it didn\'t open, copy your request and email it to <a href="mailto:' + to + '">' + to + '</a>.';
+		status.appendChild(copyButton(body));
 	});
 })();
 </script>

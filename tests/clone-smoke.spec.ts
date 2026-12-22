@@ -97,4 +97,11 @@ test('appointment form names each mistake and sends nothing', async ({ page }) =
   await expect(form.getByText('This is not a valid email.')).toBeVisible()
   await expect(form.getByText('Name is required.')).toHaveCount(0)
   await expect(form.getByText('Please input a valid phone number.')).toHaveCount(0)
+
+  // One press must be enough once the last mistake is fixed: an error that
+  // vanishes on leaving the box moves the button from under the pointer.
+  await page.locator('#fof-email').fill('test@example.com')
+  await form.getByRole('button', { name: 'Schedule Appointment' }).click()
+  await expect(page.locator('#fof-form-status')).toContainText('Your email app should open')
+  await expect(form.getByRole('button', { name: 'Copy my request' })).toBeVisible()
 })
