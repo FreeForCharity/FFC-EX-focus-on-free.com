@@ -16,7 +16,7 @@ export default function TermsOfService() {
         <div className="aria-font">
           {/* Effective Date */}
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            <em>Effective Date: 11-20-2024</em>
+            <em>Effective Date: 12-22-2026</em>
           </p>
 
           {/* Main Title */}
@@ -33,27 +33,11 @@ export default function TermsOfService() {
             Introduction
           </h1>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            Welcome to {siteConfig.name}. These Terms of Service (“Terms”) govern your access to and
-            use of this website and the services offered through it (collectively, “Services”),
-            provided by {siteConfig.name} (“we,” “us,” or “our”). By accessing or using our
-            Services, you agree to be bound by these Terms. If you do not agree to these Terms,
-            please do not use our Services.
-          </p>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            This website is provided through the free website program run by{' '}
-            <a
-              href={siteConfig.supportedBy.url}
-              className="text-[#0062cc] underline"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {siteConfig.supportedBy.name}
-            </a>
-            . {siteConfig.supportedBy.name} supplies the hosting and infrastructure;{' '}
-            {siteConfig.name} remains responsible for this site&apos;s content and for these Terms.{' '}
-            {siteConfig.supportedBy.name}&apos;s own terms govern its separate services and are not
-            incorporated into these Terms. How this arrangement affects your personal data is set
-            out in our Privacy Policy.
+            Welcome to {siteConfig.name}! These Terms of Service (“Terms”) govern your access to and
+            use of our website and services (collectively, “Services”), provided by{' '}
+            {siteConfig.name} (“we,” “us,” or “our”). By accessing or using our Services, you agree
+            to be bound by these Terms. If you do not agree to these Terms, please do not use our
+            Services.
           </p>
 
           {/* Eligibility */}
@@ -69,18 +53,6 @@ export default function TermsOfService() {
           <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">
             Use of Services
           </h1>
-
-          <h2 className="text-[26px] text-[#333] pb-[10px] leading-[26px] font-[500]">
-            Account Registration
-          </h2>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            To access certain features of our Services, you may be required to register for an
-            account. You agree to provide accurate, current, and complete information during the
-            registration process and to update such information to keep it accurate, current, and
-            complete. You are responsible for safeguarding your password and for any activities or
-            actions under your account.
-          </p>
-
           <h2 className="text-[26px] text-[#333] pb-[10px] leading-[26px] font-[500]">
             Prohibited Activities
           </h2>
@@ -102,31 +74,18 @@ export default function TermsOfService() {
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
               Collecting or storing personal data about other users without their consent.
             </li>
-            <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              Using the Services to solicit funds outside the scope of {siteConfig.name}’s mission.
-            </li>
           </ul>
 
-          {/* Donations */}
-          <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">Donations</h1>
+          <h2 className="text-[26px] text-[#333] pb-[10px] leading-[26px] font-[500]">Payments</h2>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            All donations made to {siteConfig.name} are voluntary and non-refundable. By making a
-            donation, you agree to our Donation Policy, which is incorporated by reference into
-            these Terms.
-          </p>
-
-          {/* Payments */}
-          <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">Payments</h1>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            All payments made to {siteConfig.name} are voluntary and non-refundable. No refunds will
-            be given due to the nonprofit nature of {siteConfig.name}.
+            This website does not take payments. The scope, price and payment terms of any
+            consulting work are agreed between you and {siteConfig.name} before that work starts.
           </p>
 
           {/* Intellectual Property */}
           <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">
             Intellectual Property
           </h1>
-
           <h2 className="text-[26px] text-[#333] pb-[10px] leading-[26px] font-[500]">Ownership</h2>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
             All content, trademarks, logos, and other intellectual property included in our Services
@@ -134,14 +93,12 @@ export default function TermsOfService() {
             distribute, or create derivative works based on our intellectual property without our
             express written consent.
           </p>
-
           <h2 className="text-[26px] text-[#333] pb-[10px] leading-[26px] font-[500]">
             User Content
           </h2>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            By submitting content to our Services, you grant us a non-exclusive, worldwide,
-            royalty-free, and transferable license to use, reproduce, distribute, prepare derivative
-            works of, and display such content in connection with our Services.
+            This website has no place to post or upload content. What you send us by email stays
+            yours, and we use it to respond to you and to provide our Services.
           </p>
 
           {/* Privacy */}
@@ -170,9 +127,10 @@ export default function TermsOfService() {
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
             Our Services are provided on an “as is” and “as available” basis. {siteConfig.name}{' '}
             makes no representations or warranties of any kind, express or implied, regarding the
-            use or the results of our Services in terms of accuracy, reliability, or otherwise. We
-            disclaim all warranties, express or implied, including, but not limited to, implied
-            warranties of merchantability, fitness for a particular purpose, and non-infringement.
+            use or the results of our Services in terms of accuracy, reliability, or otherwise.{' '}
+            {siteConfig.name} disclaims all warranties, express or implied, including, but not
+            limited to, implied warranties of merchantability, fitness for a particular purpose, and
+            non-infringement.
           </p>
 
           {/* Limitation of Liability */}
@@ -251,9 +209,8 @@ export default function TermsOfService() {
             If you have any questions about these Terms, please contact us at:
           </p>
           <ContactDetails />
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500] pt-[10px]">
-            Thank you for supporting {siteConfig.name} and for complying with these Terms of
-            Service.
+          <p className="text-[14px] text-[#666] pt-[10px] pb-[10px] leading-[24px] font-[500]">
+            Thank you for choosing {siteConfig.name} and for complying with these Terms of Service.
           </p>
         </div>
       </div>
