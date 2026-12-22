@@ -68,31 +68,22 @@ export default function CookiePolicy() {
             This cookie stores your cookie consent preferences. It does not store any personally
             identifiable information, and it is set only when you answer the cookie notice.
           </p>
-          <div className="bg-gray-50 p-4 rounded-lg mb-4 overflow-x-auto">
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="border-b">
-                  <th className="text-left py-2 pr-4 text-[#333]">Cookie Name</th>
-                  <th className="text-left py-2 pr-4 text-[#333]">Purpose</th>
-                  <th className="text-left py-2 text-[#333]">Duration</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td className="py-2 pr-4 font-mono text-[#666]">cookie-consent</td>
-                  <td className="py-2 pr-4 text-[#666]">
-                    Remembers your answer to the cookie notice
-                  </td>
-                  <td className="py-2 text-[#666]">12 months</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
+          <ul className="list-disc list-inside space-y-[4px] pb-[1em]">
+            <li className={li}>
+              <strong>Cookie name:</strong> cookie-consent
+            </li>
+            <li className={li}>
+              <strong>Purpose:</strong> Stores your cookie preferences
+            </li>
+            <li className={li}>
+              <strong>Duration:</strong> 12 months
+            </li>
+          </ul>
           <h3 className={h3}>3.2 Cookies From Other Companies</h3>
           <p className={p}>
-            The reviews box on our home page is loaded from Synup, which may set its own cookies
-            when that page opens. We do not control those cookies and cannot read them. Sites we
-            link to, such as the business scan tool, have their own policies.
+            The reviews box near the bottom of our pages is loaded from Synup, which may set its own
+            cookies when a page opens. We do not control those cookies and cannot read them. Sites
+            we link to, such as the business scan tool, have their own policies.
           </p>
           <h3 className={h3}>3.3 Analytics and Marketing Cookies</h3>
           <p className={p}>

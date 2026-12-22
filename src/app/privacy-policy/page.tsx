@@ -91,9 +91,9 @@ export default function PrivacyPolicy() {
           </p>
           <h3 className={h3}>3.3. Embedded Content from Other Websites</h3>
           <p className={p}>
-            The reviews box on our home page is embedded content from Synup. Embedded content from
-            other websites behaves as if you have visited the other website directly. These websites
-            may:
+            The reviews box near the bottom of our pages is embedded content from Synup. Embedded
+            content from other websites behaves as if you have visited the other website directly.
+            These websites may:
           </p>
           <ul className="list-disc list-inside space-y-[4px] pb-[1em]">
             <li className={li}>Collect data about you.</li>
