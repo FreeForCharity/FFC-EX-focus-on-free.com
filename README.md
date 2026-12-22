@@ -6,15 +6,19 @@
 
 A focused Next.js template that gives nonprofit websites a professional footer, legal policy pages, cookie compliance, analytics tracking, and team display -- all the backend formality a charity site needs.
 
-## Manage this site
+## How to edit this site
 
-The "Manage this site" link in the website footer points here. Anyone on the charity's team who
-wants to change the website starts with this section.
+The "How to edit this site" link in the website footer points here. You don't need to know any code.
+There are two ways to change the website:
 
-### Site owners: the charity's staff and board
+- **Ask for a change.** Say which page it is on, what it says now and what it should say. "Getting
+  help" below shows how to reach Free For Charity (FFC).
+- **Make the change yourself.** You describe it in plain English to an AI assistant, check the
+  preview, and approve it. The steps are below.
 
-You decide what the site says. You do not need to know any code. You describe a change in plain
-English to an AI assistant, check the preview, and approve it.
+### Site owner: Focus on Free
+
+You decide what the site says. To make your own changes:
 
 1. **Get access.** Create a free GitHub account with two-factor sign-in turned on, then ask FFC
    to add you to this repository. Then
