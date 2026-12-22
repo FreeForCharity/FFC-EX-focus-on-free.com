@@ -29,7 +29,7 @@ These five are on the site in an 800 x 400 crop. The uncropped versions are in `
 - `BusinessManHolographicGraphs.jpg`
 - `ColleaguesGivingFistBump.jpg`
 
-These seven were not used on any page and are in `media/`:
+These eight were not used on any page and are in `media/`:
 
 - `FocusHandOpenBookReadingDeskWorkWithGoldLightingMorning.jpg`
 - `CoffeeManPhoneDesk.jpg`
@@ -37,14 +37,15 @@ These seven were not used on any page and are in `media/`:
 - `CaucasianManWorking.jpg`
 - `Focus-On-Free-FoF-Logo-3D-Black.png`
 - `Focus-On-Free-FoF-Logo-3D-Black-FoF-Only.png`
+- `Focus-on-Free-Sierra-Vista-AZ-85635.mp4`: a 30-second office video from 2019, an exact copy
 - `693-reduced.jpg`: a smaller version (1184 x 783) of a 6016 x 4016 stock photo named `693.jpg`
 
 The pictures in `media/` were saved from a browser at their original pixel size, except
-`693-reduced.jpg`. They are re-encoded, not byte-for-byte copies.
+`693-reduced.jpg`. They are re-encoded, not byte-for-byte copies. The video is
+byte-for-byte the file WordPress served.
 
 ## Not in this repository
 
-- `Focus-on-Free-Sierra-Vista-AZ-85635.mp4`: a 2019 office video that no page used
 - The full-size `693.jpg`
 - Three crops WordPress made from the two logos
 - Drafts, private pages, menus and form entries, which need a WordPress sign-in to see
