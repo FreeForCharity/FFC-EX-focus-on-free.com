@@ -72,7 +72,13 @@ body{--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: 
 <style type="text/css">.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style><style type="text/css">.header-hero { background-image: linear-gradient(0deg, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.85) 100%), url(wp-content/uploads/2019/05/consulting_1600x800.jpg); }</style><link rel="icon" href="wp-content/uploads/2019/08/cropped-Focus-On-Free-FoF-Logo-3D-Black-FoF-Only-32x32.jpg" sizes="32x32" />
 <link rel="icon" href="wp-content/uploads/2019/08/cropped-Focus-On-Free-FoF-Logo-3D-Black-FoF-Only-192x192.jpg" sizes="192x192" />
 <link rel="apple-touch-icon" href="wp-content/uploads/2019/08/cropped-Focus-On-Free-FoF-Logo-3D-Black-FoF-Only-180x180.jpg" />
-		<style type="text/css" id="wp-custom-css">
+		<style type="text/css" id="fof-policy-css">
+/* Policy and not-found pages: the theme only spaces and bullets text inside .entry-content. */
+#ffc-policy-content { padding-top: 60px !important; }
+#ffc-policy-content ul { margin: 0 0 28px 40px; }
+#ffc-policy-content ul > li { list-style-type: disc; }
+</style>
+<style type="text/css" id="wp-custom-css">
 			button.primary, input[type="button"].primary, input[type="reset"].primary, input[type="submit"].primary, .button.primary {
     background-color: #fff;
     color: #333;
@@ -158,10 +164,54 @@ var genesis_responsive_menu = {"mainMenu":"Menu","menuIconClass":"ionicons-befor
 		field.classList.toggle('forminator-is_active', e.type === 'focusin');
 		field.classList.toggle('forminator-is_filled', input.value !== '');
 	}
+	/* The old form's own error messages, shown under the box as WordPress did. */
+	function problem(input) {
+		var v = input.value.trim();
+		if (input.name === 'Name') return v ? '' : 'Name is required.';
+		if (input.name === 'Email') {
+			if (!v) return 'This field is required. Please input a valid email.';
+			return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? '' : 'This is not a valid email.';
+		}
+		if (input.name === 'Phone') {
+			var digits = v.replace(/\D/g, '');
+			var ok = /^\+(?!1)/.test(v) ? digits.length >= 8 && digits.length <= 15 : /^1?[2-9]\d{9}$/.test(digits);
+			return ok ? '' : 'Please input a valid phone number.';
+		}
+		return '';
+	}
+	function check(input) {
+		var field = input.closest('.forminator-field'), note = field.querySelector('.forminator-error-message'), text = problem(input);
+		if (!note && text) {
+			note = document.createElement('span');
+			note.className = 'forminator-error-message';
+			note.id = input.id + '-error';
+			if (input.name === 'Phone') note.style.marginLeft = '-30px';
+			field.appendChild(note);
+		}
+		if (note) note.textContent = text;
+		field.classList.toggle('forminator-has_error', !!text);
+		input.setAttribute('aria-invalid', text ? 'true' : 'false');
+		if (text) input.setAttribute('aria-describedby', note.id); else input.removeAttribute('aria-describedby');
+		return !text;
+	}
+	form.noValidate = true;
 	form.addEventListener('focusin', mark);
-	form.addEventListener('focusout', mark);
+	form.addEventListener('focusout', function (e) {
+		mark(e);
+		var input = e.target;
+		if (!input.classList.contains('forminator-input')) return;
+		/* Tabbing past an untouched box is not an error until the form is sent. */
+		if (input.value === input.defaultValue && !input.hasAttribute('aria-invalid')) return;
+		check(input);
+	});
 	form.addEventListener('submit', function (e) {
 		e.preventDefault();
+		var bad = Array.prototype.filter.call(form.querySelectorAll('.forminator-input'), function (input) { return !check(input); });
+		if (bad.length) {
+			document.getElementById('fof-form-status').textContent = '';
+			bad[0].focus();
+			return;
+		}
 		var areas = Array.prototype.map.call(form.querySelectorAll('input[name="Interest"]:checked'), function (c) { return c.value; });
 		var body = 'Name: ' + form.elements.Name.value + '\nEmail: ' + form.elements.Email.value +
 			'\nPhone: ' + form.elements.Phone.value + '\nAreas of interest: ' + (areas.join(', ') || 'not given');

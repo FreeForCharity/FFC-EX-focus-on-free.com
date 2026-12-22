@@ -75,5 +75,26 @@ test('not-found page uses the site design and footer', async ({ page }) => {
   await expect(footer.getByRole('link', { name: 'Free For Charity' })).toBeVisible()
   await expect(footer.getByRole('link', { name: 'Manage this site' })).toBeVisible()
   await expect(page.locator('body')).not.toContainText('Awaiting information')
+  await expect(page.locator('[aria-current="page"]')).toHaveCount(0)
   expect(broken).toEqual([])
+})
+
+// The WordPress form named each mistake under its box. Without this, the phone
+// box's prefilled "+1" would count as a phone number.
+test('appointment form names each mistake and sends nothing', async ({ page }) => {
+  await page.goto('index.html')
+  const form = page.locator('#forminator-module-135')
+  await form.getByRole('button', { name: 'Schedule Appointment' }).click()
+  await expect(form.getByText('Name is required.')).toBeVisible()
+  await expect(form.getByText('Please input a valid email.')).toBeVisible()
+  await expect(form.getByText('Please input a valid phone number.')).toBeVisible()
+  await expect(page.locator('#fof-form-status')).toBeEmpty()
+
+  await page.locator('#fof-email').fill('abc')
+  await page.locator('#fof-phone').fill('+1 520-222-8104')
+  await page.locator('#fof-name').fill('Test')
+  await page.locator('#fof-name').blur()
+  await expect(form.getByText('This is not a valid email.')).toBeVisible()
+  await expect(form.getByText('Name is required.')).toHaveCount(0)
+  await expect(form.getByText('Please input a valid phone number.')).toHaveCount(0)
 })
