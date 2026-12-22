@@ -4,6 +4,10 @@ import { test, expect } from '@playwright/test'
 const OLD_HOST = 'focus-on-free.com'
 const PAGES: string[] = [
   '/',
+  '/technology-consulting/',
+  '/location-management/',
+  '/reputation-management/',
+  '/social-media/',
   '/privacy-policy/',
   '/cookie-policy/',
   '/terms-of-service/',
