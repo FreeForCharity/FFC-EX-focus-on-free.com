@@ -6,9 +6,9 @@
 
 A focused Next.js template that gives nonprofit websites a professional footer, legal policy pages, cookie compliance, analytics tracking, and team display -- all the backend formality a charity site needs.
 
-## How to edit this site
+## Manage this site
 
-The "How to edit this site" link in the website footer points here. You don't need to know any code.
+The "Manage this site" link in the website footer points here. You don't need to know any code.
 There are two ways to change the website:
 
 - **Ask for a change.** Say which page it is on, what it says now and what it should say. "Getting
