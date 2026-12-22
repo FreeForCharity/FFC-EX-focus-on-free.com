@@ -17,7 +17,12 @@ import { GTM_ID } from '@/lib/analytics.config'
  * analytics paragraph reflects whether a container is actually configured
  * rather than asserting a fixed answer.
  */
-export default function SupportingOrgDisclosure() {
+export default function SupportingOrgDisclosure({
+  analyticsEnabled = GTM_ID.trim() !== '',
+}: {
+  /** Pass false on a site whose published pages load no tag, whatever the config holds. */
+  analyticsEnabled?: boolean
+} = {}) {
   const supporter = siteConfig.supportedBy.name
 
   // The supporting organization's OWN site is the one place this section makes
@@ -27,8 +32,6 @@ export default function SupportingOrgDisclosure() {
   // responsibility to explain. Render nothing rather than a self-referential
   // paragraph — which is exactly what this template itself renders.
   if (siteConfig.name === supporter) return null
-
-  const analyticsEnabled = GTM_ID.trim() !== ''
 
   const p = 'text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]'
   const li = 'text-[14px] text-[#666] leading-[24px] font-[500]'

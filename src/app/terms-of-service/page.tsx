@@ -16,7 +16,7 @@ export default function TermsOfService() {
         <div className="aria-font">
           {/* Effective Date */}
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            <em>Effective Date: 11-20-2024</em>
+            <em>Effective Date: 12-22-2026</em>
           </p>
 
           {/* Main Title */}
@@ -33,11 +33,10 @@ export default function TermsOfService() {
             Introduction
           </h1>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            Welcome to {siteConfig.name}. These Terms of Service (“Terms”) govern your access to and
-            use of this website and the services offered through it (collectively, “Services”),
-            provided by {siteConfig.name} (“we,” “us,” or “our”). By accessing or using our
-            Services, you agree to be bound by these Terms. If you do not agree to these Terms,
-            please do not use our Services.
+            These Terms of Service (“Terms”) cover your use of this website, provided by{' '}
+            {siteConfig.name} (“we,” “us,” or “our”). {siteConfig.name} is an information technology
+            consulting business. By using this website, you agree to these Terms. If you do not
+            agree to them, please do not use the website.
           </p>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
             This website is provided through the free website program run by{' '}
@@ -56,38 +55,33 @@ export default function TermsOfService() {
             out in our Privacy Policy.
           </p>
 
-          {/* Eligibility */}
+          {/* Consulting work */}
           <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">
-            Eligibility
+            Consulting Work
           </h1>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            Our Services are available only to individuals who are at least 18 years old. By using
-            our Services, you represent and warrant that you are at least 18 years of age.
+            This website describes the consulting we offer. It is not an offer or a contract for any
+            particular work. Using the website or asking for an appointment does not make you a
+            client. The scope, price and payment terms of any work are set out in a separate written
+            agreement between you and {siteConfig.name}, and that agreement governs the work.
           </p>
-
-          {/* Use of Services */}
-          <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">
-            Use of Services
-          </h1>
-
-          <h2 className="text-[26px] text-[#333] pb-[10px] leading-[26px] font-[500]">
-            Account Registration
-          </h2>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            To access certain features of our Services, you may be required to register for an
-            account. You agree to provide accurate, current, and complete information during the
-            registration process and to update such information to keep it accurate, current, and
-            complete. You are responsible for safeguarding your password and for any activities or
-            actions under your account.
+            The information on this website is general. It is not advice about your own systems or
+            business, and results differ from one business to another.
           </p>
+
+          {/* Use of the website */}
+          <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">
+            Use of the Website
+          </h1>
 
           <h2 className="text-[26px] text-[#333] pb-[10px] leading-[26px] font-[500]">
             Prohibited Activities
           </h2>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            You agree not to use our Services for any unlawful purpose or in any way that could
-            harm, disable, overburden, or impair the Services. Prohibited activities include, but
-            are not limited to:
+            You agree not to use this website for any unlawful purpose or in any way that could
+            harm, disable, overburden, or impair the website. Prohibited activities include, but are
+            not limited to:
           </p>
           <ul className="list-inside ml-[1.5em] space-y-[4px]">
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
@@ -97,30 +91,12 @@ export default function TermsOfService() {
               Transmitting any harmful or malicious code, viruses, or malware.
             </li>
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              Interfering with or disrupting the integrity or performance of our Services.
+              Interfering with or disrupting the integrity or performance of this website.
             </li>
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
               Collecting or storing personal data about other users without their consent.
             </li>
-            <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              Using the Services to solicit funds outside the scope of {siteConfig.name}’s mission.
-            </li>
           </ul>
-
-          {/* Donations */}
-          <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">Donations</h1>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            All donations made to {siteConfig.name} are voluntary and non-refundable. By making a
-            donation, you agree to our Donation Policy, which is incorporated by reference into
-            these Terms.
-          </p>
-
-          {/* Payments */}
-          <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">Payments</h1>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            All payments made to {siteConfig.name} are voluntary and non-refundable. No refunds will
-            be given due to the nonprofit nature of {siteConfig.name}.
-          </p>
 
           {/* Intellectual Property */}
           <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">
@@ -129,19 +105,18 @@ export default function TermsOfService() {
 
           <h2 className="text-[26px] text-[#333] pb-[10px] leading-[26px] font-[500]">Ownership</h2>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            All content, trademarks, logos, and other intellectual property included in our Services
+            All content, trademarks, logos, and other intellectual property included in this website
             are the property of {siteConfig.name} or its licensors. You agree not to use, reproduce,
             distribute, or create derivative works based on our intellectual property without our
             express written consent.
           </p>
 
           <h2 className="text-[26px] text-[#333] pb-[10px] leading-[26px] font-[500]">
-            User Content
+            What You Send Us
           </h2>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            By submitting content to our Services, you grant us a non-exclusive, worldwide,
-            royalty-free, and transferable license to use, reproduce, distribute, prepare derivative
-            works of, and display such content in connection with our Services.
+            What you send us stays yours. We use it to answer you and to prepare for work you ask us
+            about.
           </p>
 
           {/* Privacy */}
@@ -156,11 +131,12 @@ export default function TermsOfService() {
             Third-Party Links
           </h1>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            Our Services may contain links to third-party websites or services that are not owned or
-            controlled by {siteConfig.name}. We are not responsible for the content, privacy
-            policies, or practices of any third-party websites or services. You acknowledge and
-            agree that {siteConfig.name} shall not be liable for any damages or loss caused by or in
-            connection with your use of any third-party websites or services.
+            This website contains links to third-party websites or services that are not owned or
+            controlled by {siteConfig.name}, such as our review page and business scan tool. We are
+            not responsible for the content, privacy policies, or practices of any third-party
+            websites or services. You acknowledge and agree that {siteConfig.name} shall not be
+            liable for any damages or loss caused by or in connection with your use of any
+            third-party websites or services.
           </p>
 
           {/* Disclaimer of Warranties */}
@@ -168,11 +144,11 @@ export default function TermsOfService() {
             Disclaimer of Warranties
           </h1>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            Our Services are provided on an “as is” and “as available” basis. {siteConfig.name}{' '}
-            makes no representations or warranties of any kind, express or implied, regarding the
-            use or the results of our Services in terms of accuracy, reliability, or otherwise. We
-            disclaim all warranties, express or implied, including, but not limited to, implied
-            warranties of merchantability, fitness for a particular purpose, and non-infringement.
+            This website is provided on an “as is” and “as available” basis. To the extent the law
+            allows, {siteConfig.name} makes no warranties, express or implied, about the website,
+            including implied warranties of merchantability, fitness for a particular purpose, and
+            non-infringement. Any warranty for consulting work is in the written agreement for that
+            work.
           </p>
 
           {/* Limitation of Liability */}
@@ -187,18 +163,18 @@ export default function TermsOfService() {
           </p>
           <ul className="list-inside ml-[1.5em] space-y-[4px]">
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              Your use of or inability to use our Services.
+              Your use of or inability to use this website.
             </li>
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
               Any unauthorized access to or use of our servers and/or any personal information
               stored therein.
             </li>
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              Any interruption or cessation of transmission to or from our Services.
+              Any interruption or cessation of transmission to or from this website.
             </li>
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
               Any bugs, viruses, trojan horses, or the like that may be transmitted to or through
-              our Services by any third party.
+              this website by any third party.
             </li>
           </ul>
 
@@ -210,7 +186,7 @@ export default function TermsOfService() {
             You agree to indemnify, defend, and hold harmless {siteConfig.name}, its officers,
             directors, employees, and agents, from and against any and all claims, liabilities,
             damages, losses, and expenses, including reasonable attorneys’ fees, arising out of or
-            in any way connected with your access to or use of our Services, or your violation of
+            in any way connected with your access to or use of this website, or your violation of
             these Terms.
           </p>
 
@@ -220,8 +196,7 @@ export default function TermsOfService() {
           </h1>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
             These Terms shall be governed by and construed in accordance with the laws of the United
-            States and the State of North Carolina, without regard to its conflict of law
-            principles.
+            States and the State of Arizona, without regard to its conflict of law principles.
           </p>
 
           {/* Changes to Terms */}
@@ -231,7 +206,7 @@ export default function TermsOfService() {
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
             We reserve the right to modify these Terms at any time. If we make changes, we will
             provide notice by updating the date at the top of these Terms and posting the modified
-            Terms on our website. Your continued use of our Services after the effective date of the
+            Terms on our website. Your continued use of this website after the effective date of the
             modified Terms will constitute your acceptance of the changes.
           </p>
 
@@ -240,9 +215,9 @@ export default function TermsOfService() {
             Termination
           </h1>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            We may terminate or suspend your access to our Services, without prior notice or
+            We may terminate or suspend your access to this website, without prior notice or
             liability, for any reason, including, without limitation, if you breach these Terms.
-            Upon termination, your right to use our Services will immediately cease.
+            Upon termination, your right to use this website will immediately cease.
           </p>
 
           {/* Contact Us */}
@@ -251,10 +226,6 @@ export default function TermsOfService() {
             If you have any questions about these Terms, please contact us at:
           </p>
           <ContactDetails />
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500] pt-[10px]">
-            Thank you for supporting {siteConfig.name} and for complying with these Terms of
-            Service.
-          </p>
         </div>
       </div>
     </main>
